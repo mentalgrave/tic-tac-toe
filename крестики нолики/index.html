@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Крестики-Нолики</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Крестики-Нолики</h1>
+        <div class="controls">
+            <div class="control-group">
+                <label for="mode">Режим игры:</label>
+                <select id="mode">
+                    <option value="PvP">PvP</option>
+                    <option value="PvE">PvE</option>
+                </select>
+            </div>
+            
+            <div class="control-group">
+                <label for="difficulty">Сложность бота:</label>
+                <select id="difficulty" disabled>
+                    <option value="Easy">Easy</option>
+                    <option value="Medium">Medium</option>
+                    <option value="Hard">Hard</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="game-info">
+            <div class="status" id="status">Ход игрока X</div>
+            <div class="score" id="score">X: 0 | O: 0 | Ничьи: 0</div>
+        </div>
+
+        <div class="board" id="board"></div>
+
+        <div class="actions">
+            <button id="newGame">Новая партия</button>
+            <button id="undo">Отменить ход</button>
+            <button id="resetScore">Сбросить счёт</button>
+        </div>
+
+        <div class="history">
+            <h3>История ходов</h3>
+            <ul id="history"></ul>
+        </div>
+    </div>
+    <script type="module" src="./dist/main.js"></script>
+</body>
+</html>
